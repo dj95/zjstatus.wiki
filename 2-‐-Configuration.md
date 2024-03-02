@@ -83,3 +83,107 @@ Possible formatting options are:
 
 Colors can be specified either by giving the hexadecimal rgb value or the ansi color (0..255). To simplify the specification
 by ansi color codes, the color name can also be used. They refer to the configured color in the terminal.
+
+## Swap Layouts
+
+Zellij offers a feature called [swap layouts](https://zellij.dev/documentation/swap-layouts), which allow you to switch the layout of multiple panes within a session. Since zjstatus requires to override the default layout, default swap layouts will also be overridden and unavailable until you reconfigure them.
+
+Let's use the following base layout as an example:
+
+```javascript
+layout {
+    default_tab_template {
+        children
+        pane size=1 borderless=true {
+            plugin location="https://github.com/dj95/zjstatus/releases/latest/download/zjstatus.wasm" {
+                // plugin configuration...
+            }
+        }
+    }
+}
+```
+
+In order to introduce swap layouts, add `swap_tiled_layout` or `swap_floating_layout` sections to the layout.
+
+```diff
+layout {
++   swap_tiled_layout name="vertical" {
++       tab max_panes=5 {
++           pane split_direction="vertical" {
++               pane
++               pane { children; }
++           }
++       }
++       tab max_panes=8 {
++           pane split_direction="vertical" {
++               pane { children; }
++               pane { pane; pane; pane; pane; }
++           }
++       }
++       tab max_panes=12 {
++           pane split_direction="vertical" {
++               pane { children; }
++               pane { pane; pane; pane; pane; }
++               pane { pane; pane; pane; pane; }
++           }
++       }
++   }
+
+    default_tab_template {
+        children
+        pane size=1 borderless=true {
+            plugin location="https://github.com/dj95/zjstatus/releases/latest/download/zjstatus.wasm" {
+                // plugin configuration...
+            }
+        }
+    }
+}
+```
+
+> [!TIP]
+> You can use `zellij setup --dump-swap-layout default` to dump all default swap layouts.
+
+Another way of using swap layouts is to define them in a separate file near the layout file.
+
+**zjstatus.kdl**
+
+```javascript
+layout {
+    default_tab_template {
+        children
+        pane size=1 borderless=true {
+            plugin location="https://github.com/dj95/zjstatus/releases/latest/download/zjstatus.wasm" {
+                // plugin configuration...
+            }
+        }
+    }
+}
+```
+
+**zjstatus.swap.kdl**
+
+```diff
++swap_tiled_layout name="vertical" {
++    tab max_panes=5 {
++        pane split_direction="vertical" {
++            pane
++            pane { children; }
++        }
++    }
++    tab max_panes=8 {
++        pane split_direction="vertical" {
++            pane { children; }
++            pane { pane; pane; pane; pane; }
++        }
++    }
++    tab max_panes=12 {
++        pane split_direction="vertical" {
++            pane { children; }
++            pane { pane; pane; pane; pane; }
++            pane { pane; pane; pane; pane; }
++        }
++    }
++}
+```
+
+Now swap layouts should work again. Instead of dumping the default swap layouts, you are also able to define your own ones.
