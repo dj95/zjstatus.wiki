@@ -42,7 +42,7 @@ In order to start using zjstatus you need to specify the widgets you'd like to u
 configuration. Formatting can be done with `#[..]`, while widgets and properties are surrounded by `{..}`.
 The blank space between the left and the right part can be colored with `format_space`.
 
-## 🔧 General configuration
+## General configuration
 
 This section describes some general configuration for zjstatus.
 
