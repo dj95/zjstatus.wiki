@@ -20,11 +20,13 @@ mind, that it will also clear the cache for running sessions and revokes granted
 Create a new layout in `$HOME/.config/zellij/layouts/default.kdl` (or `$ZELLIJ_CONFIG_DIR/layouts/default.kdl` if you set it). Start with the following structure, that overrides the default tab template with zjstatus as a bottom bar. When opening the layout, zellij will download the latest release and ask for permissions on the first run or updates.
 
 ```javascript
-default_tab_template {
-    children
-    pane size=1 borderless=true {
-        plugin location="https://github.com/dj95/zjstatus/releases/latest/download/zjstatus.wasm" {
-            // plugin configuration...
+layout {
+    default_tab_template {
+        children
+        pane size=1 borderless=true {
+            plugin location="https://github.com/dj95/zjstatus/releases/latest/download/zjstatus.wasm" {
+                // plugin configuration...
+            }
         }
     }
 }
@@ -38,11 +40,13 @@ plugin can be included by referencing it in a layout file, e.g. the default layo
 For using the default one, create a new layout in `$HOME/.config/zellij/layouts/default.kdl` (or `$ZELLIJ_CONFIG_DIR/layouts/default.kdl` if you set it). Start with the following structure, that overrides the default tab template with zjstatus as a bottom bar. When opening the layout, zellij will ask for permissions on the first run or updates.
 
 ```javascript
-default_tab_template {
-    children
-    pane size=1 borderless=true {
-        plugin location="file:./path/to/zjstatus.wasm" {
-            // plugin configuration...
+layout {
+    default_tab_template {
+        children
+        pane size=1 borderless=true {
+            plugin location="file:./path/to/zjstatus.wasm" {
+                // plugin configuration...
+            }
         }
     }
 }
