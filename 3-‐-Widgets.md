@@ -87,6 +87,18 @@ mode_tmux          "#[bg=#ffc387] {name} "
 mode_default_to_mode "tmux"
 ```
 
+## notify
+
+**Handle** `{notify}`
+
+Prints the last received notification message from the `zjstatus::notify::` command. The message must not contain newlines! It is automatically hidden after the configured interval. Within the format, `{message}` will be replace by the last received message.
+
+```javascript
+notification_format_unread           "#[fg=#89B4FA,bg=#181825,blink]  #[fg=#89B4FA,bg=#181825] {message} "
+notification_format_no_notifications "#[fg=#89B4FA,bg=#181825,dim]   "
+notification_show_interval           "10"
+```
+
 ## session
 
 **Handle** `{session}`
