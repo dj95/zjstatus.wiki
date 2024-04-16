@@ -1,5 +1,9 @@
 With version 0.40.0, zellij introduces [pipes for plugins](https://github.com/zellij-org/zellij/pull/3066), which allow to pipe arbitrary data to plugins. This allows us to implement a handler, that processes arbitrary commands from outside of zjstatus. As a result we gain some remote control features.
 
+> [!IMPORTANT]
+> Make sure you are using zellij 0.40.0 or newer!
+
+
 Here's an example of how to send a command to zjstatus. Run the following command **within** the same zellij session:
 
 ```bash
