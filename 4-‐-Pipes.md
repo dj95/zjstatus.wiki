@@ -20,8 +20,8 @@ Displays a notification with the given body in the notification widget.
 
 ### Rerun
 
-**Command** `rerun`
-**Arguments** `command_name`
+**Command** `rerun`  
+**Arguments** `command_name`  
 **Example** `zjstatus::rerun::command_pwd`
 
 Force to run the command with the given name again.
