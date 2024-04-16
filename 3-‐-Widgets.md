@@ -87,9 +87,9 @@ mode_tmux          "#[bg=#ffc387] {name} "
 mode_default_to_mode "tmux"
 ```
 
-## notify
+## notifications
 
-**Handle** `{notify}`
+**Handle** `{notifications}`
 
 Prints the last received notification message from the `zjstatus::notify::` command. The message must not contain newlines! It is automatically hidden after the configured interval. Within the format, `{message}` will be replace by the last received message.
 
