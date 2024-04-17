@@ -74,12 +74,21 @@ Options can be combined with a `,`, when they occur in the same bracket.
 
 Possible formatting options are:
 
-| name   | value                     | example       | description      |
-|--------|---------------------------|---------------|------------------|
-| fg     | hex or ansi color or name | `#[fg=#ffffff]` | foreground color |
-| bg     | hex or ansi color or name | `#[bg=#ffffff]` | background color |
-| bold   | none                      | `#[bold]`       | bold text        |
-| italic | none                      | `#[italic]`     | italic text      |
+| name              | value                     | example                | description      |
+|-------------------|---------------------------|------------------------|------------------|
+| fg                | hex or ansi color or name | `#[fg=#ffffff]`        | foreground color |
+| bg                | hex or ansi color or name | `#[bg=#ffffff]`        | background color |
+| bold              | none                      | `#[bold]`              | bold text        |
+| italic            | none                      | `#[italic]` *or* `#[italics]`     | italic text      |
+| underscore        | none                      | `#[underscore]`        | underline the text (check your terminal support) |
+| blink             | none                      | `#[blink]`             | blinking text (check your terminal support) |
+| hidden            | none                      | `#[hidden]`            | hide the text    |
+| strikethrough     | none                      | `#[strikethrough]`     | strike through text (check your terminal support)  |
+| double underscore | none                      | `#[double-underscore]` | double underline (check your terminal support) |
+| curly underscore  | none                      | `#[curly-underscore]`  | curly underline (check your terminal support)  |
+| dotted underscore | none                      | `#[dotted-underscore]` | dotted underline (check your terminal support) |
+| dashed underscore | none                      | `#[dashed-underscore]` | dashed underline (check your terminal support) |
+| reverse           | none                      | `#[reverse]`           | reverse foreground and background color        |
 
 Colors can be specified either by giving the hexadecimal rgb value or the ansi color (0..255). To simplify the specification
 by ansi color codes, the color name can also be used. They refer to the configured color in the terminal.
