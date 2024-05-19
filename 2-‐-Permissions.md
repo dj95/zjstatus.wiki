@@ -1,9 +1,10 @@
 Zellij requires plugins to request permissions for different actions and information. These permissions must be granted by you before you start zjstatus. Permissions can be granted by navigating to the zjstatus pane either by keyboard shortcuts or clicking on the pane. Then simply type the letter `y` to approve permissions. This process must be repeated on zjstatus updates, since the file changes.
 
 
-https://github.com/dj95/zjstatus/assets/4348959/4f4f970c-4343-411c-a543-62f564ae0a78
+https://github.com/dj95/zjstatus/assets/4348959/b2d5e939-52fd-4e4e-8b1b-91f8a92df8c6
 
-
+> [!TIP]
+> This little weird circular icon with the arrow pointing to the top left is the escape key under macOS.
 
 If you want to revoke permissions, simply clear the cache of zellij (`$HOME/.cache/zellij/` for Linux, `$HOME/Library/Caches/org.Zellij-Contributors.Zellij/ on macOS`).
 
