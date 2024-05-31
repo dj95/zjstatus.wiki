@@ -13,6 +13,9 @@ should be able to run multiple commands, it behaves a bit different than the oth
 Therefore the command need to have a name in form of e.g. `{command_pwd}` or `{command_git_branch}`. The following
 options can be provided per named command.
 
+> [!IMPORTANT]
+> NAME must be a lowercase name of your choice.
+
 ```javascript
 // the command that should be executed
 command_NAME_command  "bash -c \"pwd | base64\""
@@ -21,6 +24,8 @@ command_NAME_command  "bash -c \"pwd | base64\""
 command_NAME_format   "#[fg=blue, bg=black] {exit_code} {stdout} {stderr}"
 
 // interval in seconds, between two command runs
+//
+// Set to "0" for running the command once. Only non-negative integers are allowed.
 command_NAME_interval "1"
 
 // render mode of the command. ["static", "dynamic", "raw"]
@@ -34,6 +39,15 @@ command_NAME_interval "1"
 // "raw"     :: do not apply any formatting. This can be used to properly render
 //              ansi escape sequences from the command output.
 command_NAME_rendermode "static"
+
+// set an absolute path as cwd where the command should be executed
+command_NAME_cwd       "/Users/daniel"
+
+// specify environment variables that are set when running the command
+command_NAME_env {
+    FOO "1"
+    BAR "foo"
+}
 ```
 
 ## datetime
@@ -143,6 +157,9 @@ tab_active_sync         "#[fg=#9399B2,bold,italic] {name} {sync_indicator}"
 
 // separator between the tabs
 tab_separator           "#[fg=#6C7086,bg=#181825] | "
+
+// format when renaming a tab
+tab_rename              "#[fg=#eba0ac,bg=#181825] {index} {name} {floating_indicator} "
 
 // indicators
 tab_sync_indicator       "<> "
