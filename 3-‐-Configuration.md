@@ -66,6 +66,17 @@ border_format   "#[fg=#6C7086]"  // format specifier for theming
 border_position "top"            // "top" | "bottom" for the border position relative to the bar
 ```
 
+### Hiding format parts on over length
+
+With zjstatus 0.15.0 there is an option to hide parts (left, center, right) when the parts are so long that they flow into each other. The feature consists of two configuration option. One toggle to enable the behaviour and a configuration for the precedence, which part should stay in place and which one is the least important one and can be hidden.
+
+```javascript
+format_hide_on_overlength "false"
+format_precedence         "lrc"
+```
+
+The precedence should contain all three letters `l` (left part), `c` (center part) and `r` (right part). The first letter represents the most important part, which is always visible. The last letter is the least important and hidden first in case there are overlapping parts. With this example, the right part is hidden, when center and right part collide. Also the center part is hidden, in case the center and left part collide.
+
 ## Formatting and theming
 
 Text and modules can be themed with directives in `#[]`. These directives tell zjstatus to print the following
