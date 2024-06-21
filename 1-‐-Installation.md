@@ -44,7 +44,7 @@ layout {
     default_tab_template {
         children
         pane size=1 borderless=true {
-            plugin location="file:./path/to/zjstatus.wasm" {
+            plugin location="file:~/path/to/zjstatus.wasm" {
                 // plugin configuration...
             }
         }
