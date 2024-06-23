@@ -165,4 +165,9 @@ tab_rename              "#[fg=#eba0ac,bg=#181825] {index} {name} {floating_indic
 tab_sync_indicator       "<> "
 tab_fullscreen_indicator "[] "
 tab_floating_indicator   "⬚ "
+
+// limit tab display count
+tab_display_count         "3"  // limit to showing 3 tabs
+tab_truncate_start_format "#[fg=red,bg=#181825] < +{count} ..."
+tab_truncate_end_format   "#[fg=red,bg=#181825] ... +{count} >"
 ```
