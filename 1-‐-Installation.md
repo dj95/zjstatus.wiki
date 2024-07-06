@@ -17,6 +17,11 @@ mind, that it will also clear the cache for running sessions and revokes granted
 
 ## Automated installation
 
+> [!IMPORTANT]
+> Using the manual installation is highly recommend instead of the automatic one! Zellij currently has a bug that corrupts the download, if multiple tabs download the plugin at the same time. For further information check out the issue: [zellij-org/zellij#3479](https://github.com/zellij-org/zellij/issues/3479)
+
+
+
 Create a new layout in `$HOME/.config/zellij/layouts/default.kdl` (or `$ZELLIJ_CONFIG_DIR/layouts/default.kdl` if you set it). Start with the following structure, that overrides the default tab template with zjstatus as a bottom bar. When opening the layout, zellij will download the latest release and ask for permissions on the first run or updates.
 
 ```javascript
