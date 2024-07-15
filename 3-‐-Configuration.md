@@ -101,8 +101,40 @@ Possible formatting options are:
 | dashed underscore | none                      | `#[dashed-underscore]` | dashed underline (check your terminal support) |
 | reverse           | none                      | `#[reverse]`           | reverse foreground and background color        |
 
-Colors can be specified either by giving the hexadecimal rgb value or the ansi color (0..255). To simplify the specification
-by ansi color codes, the color name can also be used. They refer to the configured color in the terminal.
+
+### Colors
+
+The easiest way to use colors is to use either the 6 character hexadecimal value (e.g. `#00ff00`) or the ANSI color code (`0`..`255`). Color ANSI names like `blue` or `bright_blue` are also supported.
+
+```javascript
+mode_normal          "#[bg=#89b4fa] "
+mode_tmux            "#[bg=yellow] "
+mode_default_to_mode "tmux"
+```
+
+### Color Aliases
+
+Starting with version 0.17.0, zjstatus provides the ability to create color aliases. This feature allows to specify all colors in one place and use them throughout the configuration. On color changes, it must only be done in one place. To use color aliases, simply specify them somewhere in the config (I'd recommend the top :D):
+
+```javascript
+color_bg     "#181825"
+color_fg     "#9399B2"
+color_fg_dim "#6C7086"
+color_blue   "#89b4fa"
+color_orange "#ffc387"
+```
+
+Then the name (without the `color_`) can be used in the formats with a preceding `$`. Here's an example for the mode and date widget:
+
+```javascript
+mode_normal          "#[bg=$blue] "
+mode_tmux            "#[bg=$orange] "
+mode_default_to_mode "tmux"
+
+datetime          "#[fg=$fg,bg=$bg] {format} "
+datetime_format   "%A, %d %b %Y %H:%M"
+datetime_timezone "Europe/Berlin"
+```
 
 ## Swap Layouts
 
