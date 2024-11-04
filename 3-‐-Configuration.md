@@ -52,6 +52,10 @@ The option `hide_frame_for_single_pane` will toggle the pane frames depending on
 This will effectively hide the frame border, when only one pane, like an editor, is shown. Pane frames are toggled as soon
 as there is another pane created.
 
+### Hide pane frames except for search
+
+The option `hide_frame_except_for_search ` will toggle the pane frames only on, when search mode is enabled. Otherwise it will toggle the pane frames off.
+
 ### Border for the bar
 
 When hiding the pane frames, zjstatus might blend in too well with the background and opened panes since zellij won't draw
