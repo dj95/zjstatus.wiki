@@ -60,6 +60,10 @@ The option `hide_frame_except_for_search ` will toggle the pane frames only on, 
 
 The option `hide_frame_except_for_fullscreen` will toggle the pane frames only to on, when the current active pane is in fullscreen mode. Otherwise the frames are off.
 
+### Hide pane frames except for scroll
+
+The option `hide_frame_except_for_scroll` will toggle the pane frames only to on, when the scroll mode is active.
+
 ### Border for the bar
 
 When hiding the pane frames, zjstatus might blend in too well with the background and opened panes since zellij won't draw

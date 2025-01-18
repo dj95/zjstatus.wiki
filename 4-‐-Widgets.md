@@ -115,6 +115,19 @@ notification_format_no_notifications "#[fg=#89B4FA,bg=#181825,dim]   "
 notification_show_interval           "10"
 ```
 
+## pipe
+
+**Handle** `{pipe}`
+
+Display a text received by a pipe input. For sending a message, use the pipe message protocol. Like the command widget this
+widget must contain a name. E.g. `pipe_test_format` has the name `test`. For sending data to this widget, run
+`zellij pipe "zjstatus::pipe::pipe_test::your message"`. `{output}` will be replaced with the last received output from 
+the pipe. Please bear in mind to **not** send newlines through the pipe.
+
+```javascript
+pipe_NAME_format "#[fg=#89B4FA,bg=#181825] {output}"
+```
+
 ## session
 
 **Handle** `{session}`
