@@ -46,6 +46,9 @@ The blank space between the left and the right part can be colored with `format_
 
 This section describes some general configuration for zjstatus.
 
+> [!CAUTION]
+> Please disable pane_frames in your global zellij configs as zjstatus will activate them in certain scenarios. Otherwise weird behavior might occur as zellij will reset the frames on each event cycle and causes conflicts.
+
 ### Hide pane frames for tabs single panes
 
 The option `hide_frame_for_single_pane` will toggle the pane frames depending on how many panes (not plugin panes) are shown.
