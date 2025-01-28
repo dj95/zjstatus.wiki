@@ -6,7 +6,7 @@ zjframes is an additional plugin, based on zjstatus hide frames features, that r
 
 
 > [!CAUTION]
-> Please disable pane_frames in your global zellij configs as zjstatus will activate them in certain scenarios. Otherwise weird behavior might occur as zellij will reset the frames on each event cycle and causes conflicts.
+> Please disable pane_frames in your global zellij configs as zjframes will activate them in certain scenarios. Otherwise weird behavior might occur as zellij will reset the frames on each event cycle and causes conflicts.
 
 
 ## 📦 Installation
