@@ -126,6 +126,18 @@ the pipe. Please bear in mind to **not** send newlines through the pipe.
 
 ```javascript
 pipe_NAME_format "#[fg=#89B4FA,bg=#181825] {output}"
+
+// render mode of the pipe. ["static", "dynamic", "raw"]
+//
+// "static"  :: format the pipe content with the given format from the config and don't
+//              consider any other formatting directives
+// "dynamic" :: format the based on the pipe content. When the pipe
+//              content contains formatting strings for zjstatus, zjstatus will
+//              try to render them. This might lead to unexpected behavior, in case
+//              the formatting is not correct.
+// "raw"     :: do not apply any formatting. This can be used to properly render
+//              ansi escape sequences from the command output.
+pipe_NAME_rendermode "static"
 ```
 
 ## session
