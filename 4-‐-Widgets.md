@@ -152,8 +152,12 @@ sequence right before the handle in `format_left`, `format_center` or `format_ri
 **Handle** `{swap_layout}`  
 **Click behavior** Switch to the next swap layout
 
-Print the active swap layout. This module cannot be configured. For formatting, please put the Formatting
-sequence right before the handle in `format_left`, `format_center` or `format_right`.
+Print the active swap layout. The widget can be hidden if it's empty, when the correct configuration is set. The name of the layout can be used with `{name}` in the config.
+
+```javascript
+swap_layout_format          "#[fg=#6C7086] {name} "
+swap_layout_hide_if_empty   "true"
+```
 
 ## tabs
 
