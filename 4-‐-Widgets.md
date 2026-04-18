@@ -199,4 +199,7 @@ tab_floating_indicator   "⬚ "
 tab_display_count         "3"  // limit to showing 3 tabs
 tab_truncate_start_format "#[fg=red,bg=#181825] < +{count} ..."
 tab_truncate_end_format   "#[fg=red,bg=#181825] ... +{count} >"
+
+// index configuration
+tab_zero_based_index      "false" // start with 0 instead of 1 for the index
 ```
