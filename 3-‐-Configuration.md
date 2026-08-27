@@ -55,6 +55,8 @@ The option `hide_frame_for_single_pane` will toggle the pane frames depending on
 This will effectively hide the frame border, when only one pane, like an editor, is shown. Pane frames are toggled as soon
 as there is another pane created.
 
+`title` frame style won't display anything when just one pane is visible.
+
 ### Hide pane frames except for search
 
 The option `hide_frame_except_for_search ` will toggle the pane frames only on, when search mode is enabled. Otherwise it will toggle the pane frames off.
@@ -63,9 +65,17 @@ The option `hide_frame_except_for_search ` will toggle the pane frames only on, 
 
 The option `hide_frame_except_for_fullscreen` will toggle the pane frames only to on, when the current active pane is in fullscreen mode. Otherwise the frames are off.
 
+`title` frame style won't display anything on fullscreen.
+
 ### Hide pane frames except for scroll
 
 The option `hide_frame_except_for_scroll` will toggle the pane frames only to on, when the scroll mode is active.
+
+`title` frame style won't display anything on fullscreen or when just one pane is visible.
+
+### Pane style
+
+Set the pane style for the toggled panes with `pane_frame_style = "full"` or `pane_frame_style = "titles"`. It follows the new default of zellij and falls back to `titles`.
 
 ### Border for the bar
 
